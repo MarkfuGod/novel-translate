@@ -1,0 +1,4 @@
+.env
+translate.log
+__pycache__/
+*.pyc
